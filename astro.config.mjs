@@ -27,8 +27,8 @@ export default defineConfig({
   integrations: [icon()],
   fonts: [
     {
-      provider: fontProviders.google(),
       name: "Rubik",
+      provider: fontProviders.google(),
       cssVariable: "--font-rubik",
       weights: [400, 500],
       styles: ["normal", "italic"],
