@@ -1,6 +1,10 @@
 @import "tailwindcss";
 @import "sweetalert2/dist/sweetalert2.css";
 
+@theme inline {
+  --font-sans: var(--font-rubik);
+}
+
 @theme {
   --breakpoint-lg: 76.5rem;
   --breakpoint-xl: 76.5rem;
@@ -12,8 +16,6 @@
   --color-theme-gray: hsl(0, 0%, 97%);
   --color-theme-grayish-blue: hsl(229, 8%, 60%);
   --color-theme-white: #ffffff;
-
-  --font-rubik: "Rubik", "sans-serif";
 }
 
 @utility container {
